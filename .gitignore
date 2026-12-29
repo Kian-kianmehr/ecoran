@@ -1,106 +1,187 @@
 
-# ==============================
+# ==========================================
 # ECORAN - Git Ignore
-# ==============================
+# ==========================================
 
-# Environment variables and secrets
+
+# ------------------------------------------
+# Environment Variables & Secrets
+# ------------------------------------------
+
 .env
 .env.*
 !.env.example
+
 *.pem
 *.key
+secrets/
+credentials/
 
+
+# ------------------------------------------
 # Python
+# ------------------------------------------
+
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+
 build/
 dist/
 wheels/
 *.egg-info/
 .eggs/
+
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
 .coverage
+.coverage.*
 htmlcov/
 
-# Virtual environments
+
+# ------------------------------------------
+# Python Virtual Environments
+# ------------------------------------------
+
 .venv/
 venv/
 env/
 ENV/
 
+
+# ------------------------------------------
 # Django
+# ------------------------------------------
+
 staticfiles/
 media/
 local_settings.py
+
 db.sqlite3
 db.sqlite3-journal
+*.sqlite3
 
+
+# ------------------------------------------
 # Node.js
+# ------------------------------------------
+
 node_modules/
+
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+
 .npm/
 .yarn/
 .pnpm-store/
 
-# Frontend builds
+
+# ------------------------------------------
+# Frontend Build Artifacts
+# ------------------------------------------
+
 .next/
 .nuxt/
-dist/
-build/
-coverage/
 .vite/
 
-# IDEs and editors
+coverage/
+playwright-report/
+test-results/
+
+
+# ------------------------------------------
+# IDEs & Editors
+# ------------------------------------------
+
 .vscode/
 .idea/
+
 *.swp
 *.swo
 *~
 
-# Operating systems
+
+# ------------------------------------------
+# Operating Systems
+# ------------------------------------------
+
 .DS_Store
+.DS_Store?
 Thumbs.db
 Desktop.ini
 
-# Logs and temporary files
+
+# ------------------------------------------
+# Logs & Temporary Files
+# ------------------------------------------
+
 *.log
+
 logs/
 tmp/
 temp/
 .cache/
 
-# Local databases and backups
-*.sqlite3
+
+# ------------------------------------------
+# Databases & Backups
+# ------------------------------------------
+
 *.db
 backups/
 
-# Docker local overrides
+dump.rdb
+*.dump
+*.sql.gz
+
+
+# ------------------------------------------
+# Docker
+# ------------------------------------------
+
 docker-compose.override.yml
+.env.docker
 
-# Test artifacts
-playwright-report/
-test-results/
 
-# Jupyter
-.ipynb_checkpoints/
+# ------------------------------------------
+# AI Models & Datasets
+# ------------------------------------------
 
-# Local AI models and datasets
-models/
+# Ignore actual local model files but preserve directory structure
+ai/models/*
+!ai/models/.gitkeep
+
 datasets/
 data/raw/
 data/processed/
+
 *.gguf
 *.safetensors
+*.onnx
 
-# Generated documentation artifacts
-site/
 
-# Local documentation
+# ------------------------------------------
+# Jupyter
+# ------------------------------------------
+
+.ipynb_checkpoints/
+
+
+# ------------------------------------------
+# Documentation
+# ------------------------------------------
+
+# Local project documentation
 docs/
+
+
+# ------------------------------------------
+# Generated Documentation
+# ------------------------------------------
+
+site/
