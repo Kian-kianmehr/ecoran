@@ -1,0 +1,106 @@
+
+# ==============================
+# ECORAN - Git Ignore
+# ==============================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Django
+staticfiles/
+media/
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnpm-store/
+
+# Frontend builds
+.next/
+.nuxt/
+dist/
+build/
+coverage/
+.vite/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Local databases and backups
+*.sqlite3
+*.db
+backups/
+
+# Docker local overrides
+docker-compose.override.yml
+
+# Test artifacts
+playwright-report/
+test-results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local AI models and datasets
+models/
+datasets/
+data/raw/
+data/processed/
+*.gguf
+*.safetensors
+
+# Generated documentation artifacts
+site/
+
+# Local documentation
+docs/
